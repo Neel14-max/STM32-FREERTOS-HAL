@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="/* USER CODE BEGIN RTOS_THREADS */"/>
+			<item value="/* USER CODE BEGIN Includes */"/>
+			<item value="HAL_GPIO_TogglePin(LED_GREEN_GPIO_Port, LED_GREEN_Pin);"/>
+			<item value="void StartLEDTask(void *argument)"/>
+			<item value="LEDTaskHandle = osThreadNew(StartLEDTask, NULL, &amp;LEDTask_attributes);"/>
+		</list>
+	</section>
+</section>

@@ -1,0 +1,9 @@
+../Drivers/CMSIS/Include/core_cm4.h:1938:34:__NVIC_SystemReset	4	static,ignoring_inline_asm
+../Core/Src/freertos.c:197:6:MX_FREERTOS_Init	8	static
+../Core/Src/freertos.c:293:6:UART2_QueueSendFromISR	24	static,ignoring_inline_asm
+../Core/Src/freertos.c:330:6:USB_CommandQueueSend	80	static
+../Core/Src/freertos.c:388:6:StartLEDTask	16	static
+../Core/Src/freertos.c:435:6:StartUARTTask	24	static
+../Core/Src/freertos.c:499:6:StartMonitorTask	2024	static
+../Core/Src/freertos.c:856:6:StartCommandTask	80	static
+../Core/Src/freertos.c:910:13:ProcessCommand	1136	static

@@ -1,0 +1,10 @@
+16:24:58 **** Incremental Build of configuration Debug for project stm32-warmup ****
+make -j20 all 
+arm-none-eabi-size  stm32-warmup.elf 
+   text	   data	    bss	    dec	    hex	filename
+  67240	    712	  28992	  96944	  17ab0	stm32-warmup.elf
+Finished building: default.size.stdout
+ 
+
+16:24:58 Build Finished. 0 errors, 0 warnings. (took 238ms)
+

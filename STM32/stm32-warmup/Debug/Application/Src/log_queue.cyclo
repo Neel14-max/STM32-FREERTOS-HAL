@@ -1,0 +1,5 @@
+../Application/Src/log_queue.c:17:6:log_queue_init	2
+../Application/Src/log_queue.c:22:6:log_send	3
+../Application/Src/log_queue.c:40:6:log_queue_receive	3
+../Application/Src/log_queue.c:45:10:log_queue_depth	2
+../Application/Src/log_queue.c:50:10:log_queue_capacity	1

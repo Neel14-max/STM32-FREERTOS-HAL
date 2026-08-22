@@ -1,0 +1,4 @@
+../Application/Src/task_stats.c:30:6:task_stats_set_handles	24	static
+../Application/Src/task_stats.c:40:6:task_stats_set_queues	16	static
+../Application/Src/task_stats.c:45:13:log_stack	32	static
+../Application/Src/task_stats.c:53:6:task_stats	56	static

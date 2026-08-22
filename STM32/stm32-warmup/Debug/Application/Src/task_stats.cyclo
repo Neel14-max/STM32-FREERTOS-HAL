@@ -1,0 +1,4 @@
+../Application/Src/task_stats.c:30:6:task_stats_set_handles	1
+../Application/Src/task_stats.c:40:6:task_stats_set_queues	1
+../Application/Src/task_stats.c:45:13:log_stack	2
+../Application/Src/task_stats.c:53:6:task_stats	3

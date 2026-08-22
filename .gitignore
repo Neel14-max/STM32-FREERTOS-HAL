@@ -1,0 +1,29 @@
+# ESP-IDF build output
+**/build/
+
+# ESP-IDF generated files
+sdkconfig.old
+sdkconfig.*.old
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Compiled binaries
+*.bin
+*.elf
+*.map
+*.hex
+
+# Ninja/CMake generated files
+.ninja_deps
+.ninja_log
+CMakeCache.txt
+cmake_install.cmake
+
+# OS files
+.DS_Store
+Thumbs.db

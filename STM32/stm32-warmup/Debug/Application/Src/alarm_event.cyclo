@@ -1,0 +1,5 @@
+../Application/Src/alarm_event.c:9:6:alarm_event_init	2
+../Application/Src/alarm_event.c:14:6:alarm_event_set	2
+../Application/Src/alarm_event.c:19:6:alarm_event_clear	2
+../Application/Src/alarm_event.c:24:10:alarm_event_get	2
+../Application/Src/alarm_event.c:29:10:alarm_event_wait	4

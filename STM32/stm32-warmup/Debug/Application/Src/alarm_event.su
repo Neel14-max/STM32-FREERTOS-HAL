@@ -1,0 +1,5 @@
+../Application/Src/alarm_event.c:9:6:alarm_event_init	16	static,ignoring_inline_asm
+../Application/Src/alarm_event.c:14:6:alarm_event_set	16	static
+../Application/Src/alarm_event.c:19:6:alarm_event_clear	16	static
+../Application/Src/alarm_event.c:24:10:alarm_event_get	8	static
+../Application/Src/alarm_event.c:29:10:alarm_event_wait	40	static
